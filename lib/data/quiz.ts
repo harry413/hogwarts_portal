@@ -1,0 +1,118 @@
+import { QuizQuestion } from '@/types'
+
+export const quizQuestions: QuizQuestion[] = [
+  {
+    id: 1,
+    question: 'What is the incantation for the Disarming Charm?',
+    options: ['Stupefy', 'Expelliarmus', 'Protego', 'Reducto'],
+    correct: 1,
+    category: 'Spells',
+  },
+  {
+    id: 2,
+    question: 'Which house values bravery and courage above all?',
+    options: ['Slytherin', 'Ravenclaw', 'Hufflepuff', 'Gryffindor'],
+    correct: 3,
+    category: 'Houses',
+  },
+  {
+    id: 3,
+    question: 'What creature guards the entrance to the Gryffindor common room?',
+    options: ['A ghost', 'A painting', 'A statue', 'A door'],
+    correct: 1,
+    category: 'Locations',
+  },
+  {
+    id: 4,
+    question: 'Who is the Half-Blood Prince?',
+    options: ['Harry Potter', 'Severus Snape', 'Tom Riddle', 'Albus Dumbledore'],
+    correct: 1,
+    category: 'Characters',
+  },
+  {
+    id: 5,
+    question: 'What is the only known defense against Dementors?',
+    options: ['Protego', 'Expecto Patronum', 'Expelliarmus', 'Stupefy'],
+    correct: 1,
+    category: 'Spells',
+  },
+  {
+    id: 6,
+    question: "Which magical object shows the deepest desires of one's heart?",
+    options: ['Pensieve', 'Mirror of Erised', 'Crystal Ball', 'Resurrection Stone'],
+    correct: 1,
+    category: 'Objects',
+  },
+  {
+    id: 7,
+    question: "What form does Harry's Patronus take?",
+    options: ['Phoenix', 'Stag', 'Doe', 'Wolf'],
+    correct: 1,
+    category: 'Characters',
+  },
+  {
+    id: 8,
+    question: 'Which Weasley twin dies in the Battle of Hogwarts?',
+    options: ['Fred', 'George', 'Ron', 'Percy'],
+    correct: 0,
+    category: 'Characters',
+  },
+  {
+    id: 9,
+    question: "What is the core of Harry's wand?",
+    options: ['Dragon Heartstring', 'Unicorn Hair', 'Phoenix Feather', 'Thestral Tail Hair'],
+    correct: 2,
+    category: 'Objects',
+  },
+  {
+    id: 10,
+    question: 'Who was the Potions Master before Snape?',
+    options: ['McGonagall', 'Slughorn', 'Sprout', 'Flitwick'],
+    correct: 1,
+    category: 'Characters',
+  },
+  {
+    id: 11,
+    question: "What does the Marauder's Map show?",
+    options: ['Secret passages', "Everyone's location", 'Both', 'None'],
+    correct: 2,
+    category: 'Objects',
+  },
+  {
+    id: 12,
+    question: 'Which Horcrux was destroyed first?',
+    options: ['The Diary', 'The Ring', 'The Locket', 'The Cup'],
+    correct: 0,
+    category: 'Story',
+  },
+  {
+    id: 13,
+    question: "What is the name of Hagrid's giant half-brother?",
+    options: ['Grawp', 'Golgomath', 'Karkus', 'Olympe'],
+    correct: 0,
+    category: 'Characters',
+  },
+  {
+    id: 14,
+    question: 'Which spell creates light from the wand tip?',
+    options: ['Nox', 'Lumos', 'Incendio', 'Alohomora'],
+    correct: 1,
+    category: 'Spells',
+  },
+  {
+    id: 15,
+    question: 'What platform do Hogwarts students depart from?',
+    options: ['9', '9¾', '10', '8½'],
+    correct: 1,
+    category: 'Locations',
+  },
+]
+
+export const levelThresholds = [
+  { name: 'Novice', min: 0 },
+  { name: 'Apprentice', min: 500 },
+  { name: 'Student', min: 1000 },
+  { name: 'Prefect', min: 2000 },
+  { name: 'Auror', min: 3500 },
+  { name: 'Master Wizard', min: 5000 },
+]
