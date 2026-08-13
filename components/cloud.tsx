@@ -187,50 +187,49 @@ export default function MysticValley() {
         className="absolute top-0 left-1/3 w-96 h-96 rounded-full"
         style={{
           background:
-            'radial-gradient(circle, rgba(255,250,200,0.4) 0%, transparent 40%)',
-          filter: 'blur(40px)',
+            'radial-gradient(circle, rgba(245, 200, 105, 0.4) 0%, transparent 40%)',
+          filter: 'blur(20px)',
         }}
       />
 
       {/* ═══ CLOUDS & FOG LAYERS ═══ */}
 
       {/* High altitude wispy clouds */}
-      <CloudLayer delay={0} duration={80} y="8%" opacity={0.7} blur={2} width="140%" direction={1} />
-      <CloudLayer delay={25} duration={95} y="5%" opacity={0.5} blur={3} width="120%" direction={-1} />
+      <CloudLayer delay={0} duration={80} y="8%" opacity={0.3} blur={2} width="140%" direction={1} />
+      <CloudLayer delay={25} duration={95} y="5%" opacity={0.2} blur={3} width="120%" direction={-1} />
 
       {/* Mid-level clouds */}
-      <CloudLayer delay={10} duration={70} y="25%" opacity={0.6} blur={4} width="160%" direction={1} />
+      <CloudLayer delay={10} duration={70} y="25%" opacity={0.3} blur={4} width="160%" direction={1} />
       <CloudLayer delay={35} duration={85} y="22%" opacity={0.4} blur={5} width="130%" direction={-1} />
 
       {/* Valley fog banks — the key feature from the image */}
-      <FogBank top="45%" left="5%" width="400px" height="80px" opacity={0.7} duration={20} delay={0} />
-      <FogBank top="50%" left="30%" width="500px" height="100px" opacity={0.6} duration={25} delay={3} />
-      <FogBank top="48%" left="60%" width="350px" height="70px" opacity={0.65} duration={22} delay={6} />
-      <FogBank top="52%" left="75%" width="450px" height="90px" opacity={0.55} duration={28} delay={2} />
+      <FogBank top="45%" left="5%" width="400px" height="80px" opacity={0.1} duration={20} delay={0} />
+      <FogBank top="50%" left="30%" width="500px" height="100px" opacity={0.4} duration={25} delay={6} />
+      <FogBank top="48%" left="60%" width="350px" height="70px" opacity={0.3} duration={22} delay={10} />
+      <FogBank top="52%" left="75%" width="450px" height="90px" opacity={0.23} duration={28} delay={12} />
 
       {/* Low-lying mist near water */}
-      <MistLayer y="60%" opacity={0.5} duration={15} />
-      <MistLayer y="65%" opacity={0.4} duration={18} />
-      <MistLayer y="70%" opacity={0.3} duration={20} />
+      <MistLayer y="60%" opacity={0.1} duration={15} />
+      <MistLayer y="65%" opacity={0.32} duration={18} />
+      <MistLayer y="70%" opacity={0.13} duration={20} />
 
       {/* Floating cloud clusters */}
-      <FloatingCloud size={300} x="10%" y="40%" duration={18} delay={0} />
-      <FloatingCloud size={250} x="70%" y="35%" duration={22} delay={4} />
-      <FloatingCloud size={350} x="40%" y="55%" duration={20} delay={2} />
-      <FloatingCloud size={200} x="85%" y="50%" duration={16} delay={6} />
-      <FloatingCloud size={280} x="20%" y="60%" duration={24} delay={1} />
+      <FloatingCloud size={100} x="10%" y="40%" duration={18} delay={0} />
+      <FloatingCloud size={150} x="70%" y="35%" duration={22} delay={4} />
+      <FloatingCloud size={50} x="40%" y="55%" duration={20} delay={2} />
+      <FloatingCloud size={160} x="85%" y="50%" duration={16} delay={6} />
+      <FloatingCloud size={180} x="20%" y="60%" duration={24} delay={1} />
 
       {/* Foreground mist */}
       <div
         className="absolute bottom-0 w-full h-32"
         style={{
-          background: 'linear-gradient(to top, rgba(255,255,255,0.5) 0%, transparent 100%)',
-          filter: 'blur(20px)',
+          background: 'linear-gradient(to top, rgba(177, 168, 168, 0.5) 0%, transparent 100%)',
+          filter: 'blur(50px)',
         }}
       />
 
-      {/* Interactive overlay */}
-      <SpawnCloudOverlay />
+     
 
       
     </div>

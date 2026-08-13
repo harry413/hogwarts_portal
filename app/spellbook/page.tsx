@@ -32,15 +32,15 @@ export default function SpellbookPage() {
   }
 
   const cardGradients = [
-    'linear-gradient(225deg, rgba(164, 31, 42, 0.92) 0%, rgba(88, 27, 30, 0.88) 28%, rgba(26, 19, 22, 0.95) 100%)',
-    'linear-gradient(225deg, rgba(14, 41, 88, 0.96) 0%, rgba(20, 33, 54, 0.90) 35%, rgba(15, 19, 28, 0.96) 100%)',
-    'linear-gradient(225deg, rgba(160, 126, 46, 0.95) 0%, rgba(66, 58, 22, 0.88) 35%, rgba(20, 17, 14, 0.96) 100%)',
-    'linear-gradient(225deg, rgba(121, 92, 27, 0.95) 0%, rgba(57, 49, 18, 0.88) 38%, rgba(19, 18, 17, 0.96) 100%)',
-    'linear-gradient(225deg, rgba(11, 79, 68, 0.95) 0%, rgba(23, 48, 46, 0.88) 36%, rgba(13, 17, 18, 0.96) 100%)',
-    'linear-gradient(225deg, rgba(119, 88, 140, 0.94) 0%, rgba(55, 40, 68, 0.90) 38%, rgba(18, 16, 22, 0.96) 100%)',
-    'linear-gradient(225deg, rgba(113, 47, 62, 0.94) 0%, rgba(59, 31, 38, 0.88) 40%, rgba(17, 14, 17, 0.96) 100%)',
-    'linear-gradient(225deg, rgba(47, 74, 94, 0.94) 0%, rgba(25, 43, 54, 0.89) 40%, rgba(13, 15, 17, 0.96) 100%)',
-    'linear-gradient(225deg, rgba(110, 84, 150, 0.94) 0%, rgba(58, 39, 76, 0.88) 38%, rgba(17, 15, 22, 0.96) 100%)'
+    'linear-gradient(225deg, #a41f2aeb 0%, #581b1ee0 28%, #1a1316f2 100%)',
+    'linear-gradient(225deg, #0e2958f5 0%, #142136e6 35%, #0f131cf5 100%)',
+    'linear-gradient(225deg, #a07e2ef2 0%, #423a16e0 35%, #14110ef5 100%)',
+    'linear-gradient(225deg, #795c1bf2 0%, #393112e0 38%, #131211f5 100%)',
+    'linear-gradient(225deg, #0b4f44f2 0%, #17302ee0 36%, #0d1112f5 100%)',
+    'linear-gradient(225deg, #77588cf0 0%, #372844e6 38%, #121016f5 100%)',
+    'linear-gradient(225deg, #712f3ef0 0%, #3b1f26e0 40%, #110e11f5 100%)',
+    'linear-gradient(225deg, #2f4a5ef0 0%, #192b36e3 40%, #0d0f11f5 100%)',
+    'linear-gradient(225deg, #6e5496f0 0%, #3a274ce0 38%, #110f16f5 100%)'
   ]
 
   return (

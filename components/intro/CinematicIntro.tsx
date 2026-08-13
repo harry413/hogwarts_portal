@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useApp } from '@/lib/context'
+import { ArrowBigRightDashIcon } from 'lucide-react'
 
 interface CinematicIntroProps {
   onComplete: () => void
@@ -102,6 +103,7 @@ export default function CinematicIntro({ onComplete, onSkip }: CinematicIntroPro
             transition={{ duration: 2 }}
             className="absolute inset-0"
           >
+             
             <div className="absolute inset-0 bg-gradient-to-b from-amber-950/30 via-midnight to-midnight" />
             <div 
               className="absolute inset-0 opacity-20"
@@ -256,20 +258,6 @@ export default function CinematicIntro({ onComplete, onSkip }: CinematicIntroPro
               className="absolute top-16 right-1/4 w-24 h-24 md:w-32 md:h-32 rounded-full bg-moonlight/20 blur-sm"
             />
 
-            <motion.svg
-              initial={{ opacity: 0, y: 100 }}
-              animate={{ opacity: 0.3, y: 0 }}
-              transition={{ delay: 1.5, duration: 3 }}
-              viewBox="0 0 1200 600"
-              className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-5xl"
-              fill="currentColor"
-            >
-              <path
-                d="M0 600 L0 400 L50 400 L50 350 L100 350 L100 400 L150 400 L150 300 L200 300 L200 250 L250 250 L250 300 L300 300 L300 400 L350 400 L350 200 L400 200 L400 150 L450 150 L450 200 L500 200 L500 400 L550 400 L550 280 L600 280 L600 220 L650 220 L650 280 L700 280 L700 400 L750 400 L750 180 L800 180 L800 130 L850 130 L850 180 L900 180 L900 400 L950 400 L950 320 L1000 320 L1000 260 L1050 260 L1050 320 L1100 320 L1100 400 L1150 400 L1150 350 L1200 350 L1200 600 Z"
-                className="text-midnight-light"
-              />
-            </motion.svg>
-
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 0.4 }}
@@ -318,9 +306,9 @@ export default function CinematicIntro({ onComplete, onSkip }: CinematicIntroPro
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={handleSkip}
-            className="absolute bottom-8 right-8 px-6 py-3 border border-gold/30 text-gold/60 text-xs tracking-[0.2em] font-body hover:text-gold hover:border-gold/60 transition-all z-10"
+            className="absolute flex items-center justify-center bottom-8 right-8 px-6 py-3  text-gold/60 text-xs tracking-[0.2em] font-body hover:text-gold transition-all z-10 animate-pulse gap-2"
           >
-            SKIP INTRO
+            SKIP INTRO <ArrowBigRightDashIcon/>
           </motion.button>
         )}
       </AnimatePresence>

@@ -28,7 +28,7 @@ export default function Home() {
     } else {
       setShowContent(true)
     }
-  }, [3000])
+  }, [])
 
   const handleIntroComplete = useCallback(() => {
     setShowIntro(false)

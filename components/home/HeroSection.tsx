@@ -67,13 +67,13 @@ export default function HeroSection() {
         <MysticValley />
       </div>
 
-      <div className="absolute right-0 top-1/2 z-20 -translate-y-1/2 hidden md:block -rotate-45">
+      {/* <div className="absolute right-0 top-1/2 z-20 -translate-y-1/2 hidden md:block -rotate-45">
         <img
           src="/broomstick.svg"
           alt="Broomstick"
           className="h-24 w-150  drop-shadow-[0_0_20px_rgba(201,168,76,0.35)]"
         />
-      </div>
+      </div> */}
       <motion.div style={{ y, opacity, scale }} className="relative z-20 px-4 w-full md:w-3/4 ">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
