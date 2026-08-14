@@ -306,7 +306,7 @@ export default function CinematicIntro({ onComplete, onSkip }: CinematicIntroPro
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={handleSkip}
-            className="absolute flex items-center justify-center bottom-8 right-8 px-6 py-3  text-gold/60 text-xs tracking-[0.2em] font-body hover:text-gold transition-all z-10 animate-pulse gap-2"
+            className="absolute flex items-center justify-center bottom-8 right-8 px-6 py-3 text-gold/60 text-xs tracking-[0.2em] font-body hover:text-gold transition-all z-10 animate-pulse gap-2"
           >
             SKIP INTRO <ArrowBigRightDashIcon/>
           </motion.button>

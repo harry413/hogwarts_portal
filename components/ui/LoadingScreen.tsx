@@ -49,7 +49,7 @@ export default function LoadingScreen({ onComplete }: { onComplete: () => void }
         <motion.div
           initial={{ opacity: 1, scale: 1 }}
           animate={{ opacity: 1, scale: 1 }}
-          exit={{ opacity: 0, scale: 1.12 }}
+          exit={{ opacity: 0, scale: 2}}
           transition={{ duration: 0.9, ease: 'easeInOut' }}
           className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-midnight"
         >
@@ -61,7 +61,9 @@ export default function LoadingScreen({ onComplete }: { onComplete: () => void }
           /> */}
 
           {/* Magical crest */}
-          <div style={{ width: '100%', height: '600px', position: 'absolute' }}>
+          <div 
+            className='absolute w-full max-h-screen'
+          >
               <MoltenMetal
                 color1="#5227FF"
                 color2="#FF9FFC"
@@ -107,7 +109,7 @@ export default function LoadingScreen({ onComplete }: { onComplete: () => void }
             >
               {loadingTexts[textIndex]}
             </motion.p>
-          </AnimatePresence>
+          </AnimatePresence> 
 
           {/* Progress bar */}
           <div className="relative w-56 md:w-72 h-12">
